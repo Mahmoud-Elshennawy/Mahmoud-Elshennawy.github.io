@@ -23,14 +23,12 @@ portfolio/
 ## Page order
 
 1. Hero — name, role, one-line pitch, CV button, `profile.json` panel
-2. Proof strip — 150 training hours, 3 certificates, 5 projects and write-ups, graduating 2027
+2. Proof strip — 150 training hours, 3 certificates, graduating 2027
 3. About — two paragraphs plus an "At a glance" card
-4. Projects — A* pathfinding, ESP32 telemetry node, YOLO object counting
-5. Write-ups — ToolShell case study, ZABATHA report
-6. Hands-on — "Currently learning" strip, TryHackMe Advent of Cyber 2026, CTF-style exercises
-7. Training — three certificate cards
-8. Skills — four columns
-9. Contact — "What I'm looking for", email, LinkedIn, GitHub, phone, CV
+4. Hands-on — "Currently learning" strip, TryHackMe Advent of Cyber 2026, CTF-style exercises
+5. Training — three certificate cards
+6. Skills — four columns
+7. Contact — "What I'm looking for", email, LinkedIn, GitHub, phone, CV
 
 ## Preview locally
 
@@ -44,15 +42,8 @@ python3 -m http.server 8000
 
 ## Before publishing: fill these placeholders
 
-Six links currently use `href="#"` with the title
-"Link to be added before publishing". Replace each with the real URL and add
-`target="_blank" rel="noopener"` if the link leaves the site.
-
-| Where | What it needs |
-| --- | --- |
-| Projects ×3 | repository or demo link for A*, the ESP32 node, the YOLO counter |
-| Write-ups ×2 | a link to the ToolShell PDF and to the ZABATHA report |
-| Contact | the GitHub profile URL |
+No placeholder links remain: every link on the page goes somewhere real,
+including the GitHub profile in Contact.
 
 The TryHackMe profile is already live: https://tryhackme.com/p/Mahmoudelshennwy
 (it appears in the Hands-on card and in the contact links).
@@ -79,10 +70,10 @@ All paths are relative, so the site works at a domain root or in a subfolder.
 ## Content sources
 
 Everything on the page comes from the CV or from his own work: education, the
-three certificates, the skills, the languages, the three projects, and the two
-written reports. The numbers in the proof strip are countable from the same
-sources (150 diploma hours, 3 certificates, 3 projects + 2 write-ups, class of
-2027). No metrics, client names or results were invented.
+three certificates, the skills, the languages and the TryHackMe and CTF practice.
+The numbers in the proof strip are countable from the same sources (150 diploma
+hours, 3 certificates, class of 2027). No metrics, client names or results were
+invented.
 
 The Hands-on section names TryHackMe Advent of Cyber 2026 and CTF-style
 exercises; no platform accounts are claimed beyond that.
