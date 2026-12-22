@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ME">
+  <rect width="64" height="64" rx="14" fill="#0b0f14"/>
+  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="13.25" fill="none" stroke="#35d6a4" stroke-opacity="0.35" stroke-width="1.5"/>
+  <text x="32" y="41" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="23" font-weight="600" letter-spacing="0.5" fill="#35d6a4">ME</text>
+</svg>
